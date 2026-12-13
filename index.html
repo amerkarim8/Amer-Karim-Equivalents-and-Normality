@@ -5,7 +5,7 @@
 function ok(o,p,html){o.dir='rtl';o.className='out';o.innerHTML=html;p.dir='rtl';p.className='';}
 function bad(o,p,msg){o.dir='rtl';o.className='out bad';o.textContent=msg;p.textContent='';}
 const f1=[g('m1'),g('n1')],o1=g('out1'),n1=g('note1');
-function c1(){try{const r=EqLab.equivalentMass(f1[0].value,f1[1].value);ok(o1,n1,'الكتلة المكافئة <span class="ltr">'+EqLab.fmt(r.equivalent)+' g/eq</span>.');n1.innerHTML='الكتلة المولية <span class="ltr">'+EqLab.fmt(r.molar)+' g/mol</span> مقسومة على <span class="ltr">'+EqLab.fmt(r.n)+'</span> مكافئات في المول.';}catch(e){bad(o1,n1,e.message);}}
+function c1(){try{const r=EqLab.equivalentMass(f1[0].value,f1[1].value);ok(o1,n1,'الكتلة المكافئة <span class="ltr">'+EqLab.fmt(r.equivalent)+' g/eq</span>.');n1.innerHTML='الكتلة المولية <span class="ltr">'+EqLab.fmt(r.molar)+' g/mol</span> مقسومة على عدد المكافئات في المول وهو <span class="ltr">'+EqLab.fmt(r.n)+'</span>.';}catch(e){bad(o1,n1,e.message);}}
 const f2=[g('g2'),g('e2'),g('v2')],o2=g('out2'),n2=g('note2');
 function c2(){try{const r=EqLab.normality(f2[0].value,f2[1].value,f2[2].value);ok(o2,n2,'التركيز المكافئ <span class="ltr">'+EqLab.fmt(r.normal)+' eq/L</span>.');n2.innerHTML='عدد المكافئات <span class="ltr">'+EqLab.fmt(r.equivalents)+'</span>، والتركيز <span class="ltr">'+EqLab.fmt(r.gramsPerLitre)+' g/L</span>.';}catch(e){bad(o2,n2,e.message);}}
 const f3=[g('c3'),g('va3'),g('vb3'),g('k3')],o3=g('out3'),n3=g('note3');
